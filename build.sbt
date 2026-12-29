@@ -10,7 +10,7 @@ lazy val root = (project in file("."))
 
       "org.http4s" %% "http4s-core" % "1.0.0-M48",
 
-      "org.typelevel" %% "cats-effect" % "3.7.1"
+      "org.typelevel" %% "cats-effect" % "3.7.2"
     )
   )
 
